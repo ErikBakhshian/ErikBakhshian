@@ -1,58 +1,19 @@
-# Erik Bakhshyan
+## Hi, I’m Erik
 
-Frontend Engineer from Armenia
+I like building interfaces that are easy to use today and easy to change a year from now.
 
-Four years of commercial experience building production web applications
-end to end. I work primarily with React, Next.js and TypeScript, and I
-tend to take on the harder parts of a build - application architecture,
-e-commerce logic, headless CMS setup - rather than the interface layer
-alone.
+I work on web applications for US clients. My focus is frontend architecture and performance, and I also design APIs and manage deployments.
 
-Over the past two years my focus has been AI-powered product features on
-top of the OpenAI API: prompt design, structured output parsed into the
-UI, and the error handling, rate limiting and edge cases that separate a
-demo from something a business runs on.
+### [List In Hive](https://listinhive.com/en) · Forms and filters for 440+ categories
 
----
+A seller enters a car’s mileage. A buyer filters by it. In the React system I designed, **one field definition** powers both the listing form and the search filter. I can add new categories by editing the configuration.
 
-### Core stack
+I was one of three developers who built the MVP. I’ve been the sole developer since launch. The marketplace supports three languages and serves **8,000 to 12,000 users a day**.
 
-**Frontend** React · Next.js · TypeScript · JavaScript · Redux
-**Data & APIs** GraphQL · REST · Strapi (headless CMS)
-**AI** OpenAI API
-**Practices** SSR · Core Web Vitals · technical SEO · agile delivery
+### Other work
 
----
+- **[Pogosyan Law](https://pogosyanlaw.com/ai)** - I developed the site and case assessment tool with Next.js and Node.js. To keep estimates consistent, I separated rule-based calculations from AI-generated explanations.
 
-### Selected work
+- **[Rings by Irina](https://ringsbyirina.com/ai-designer)** - Customers can turn text or a photo into four views of a ring. I created the store and AI ring designer, then built and shipped the React Native app for iOS and Android.
 
-**AI Case Value Insight** - Pogosyan Law Firm
-Case assessment tool returning attorney-style evaluations in under 60
-seconds, for a California personal injury firm.
-
-**List in Hive** - online marketplace
-440+ categories with config-driven category forms, category-dependent
-search filters, server-rendered listing pages, and AI-assisted listing
-creation.
-
-**IFAB** - architectural facade manufacturer
-Custom e-commerce platform with a Strapi + GraphQL admin panel enabling
-the client to manage content independently.
-
-**VUKI AI** - creative fabrication studio
-AI visual concept generator: a one-line brief in, a generated concept out.
-
----
-
-### Currently
-
-Extending into React Native, building a mobile application for a fine
-jewelry client.
-
-
-<div align="center">
- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErBakhshyan/ErBakhshyan/output/github-contribution-grid-snake-dark.svg">
-  <img alt="snake!" src="https://raw.githubusercontent.com/ErBakhshyan/ErBakhshyan/output/github-contribution-grid-snake.svg">
- </picture>
-</div>
+- **[WeFix](https://wefixcollisioncenter.com/ai-estimator)** - I built the site and its AI repair estimator with Next.js, Payload CMS and PostgreSQL. I wrote end-to-end tests with Playwright and integration tests with Vitest.
